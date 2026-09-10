@@ -41,3 +41,16 @@ function walk(dir) {
 
 walk(path.join(process.cwd(), 'node_modules'));
 console.log('jose workerd exports patched for OpenNext');
+
+// OpenNext 1.20.2 stubs optional imports without MODULE_NOT_FOUND, preventing
+// Next's React 18 server.edge -> server.browser fallback (upstream issue #1325).
+const optionalDepsPath = path.join(process.cwd(), 'node_modules/@opennextjs/cloudflare/dist/cli/build/patches/plugins/optional-deps.js');
+const optionalDeps = fs.readFileSync(optionalDepsPath, 'utf8');
+const originalStub = 'throw new Error(\'Missing optional dependency "${pluginData.name}"\')';
+const fixedStub = 'throw Object.assign(new Error(\'Missing optional dependency "${pluginData.name}"\'), { code: "MODULE_NOT_FOUND" })';
+if (optionalDeps.includes(originalStub)) {
+  fs.writeFileSync(optionalDepsPath, optionalDeps.replace(originalStub, fixedStub));
+} else if (!optionalDeps.includes(fixedStub)) {
+  throw new Error('OpenNext optional-dependency patch needs review after dependency update');
+}
+console.log('OpenNext optional-dependency fallback patched for React 18');
