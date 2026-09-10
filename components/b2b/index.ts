@@ -1,0 +1,13 @@
+export { default as B2bNav } from './B2bNav';
+export { default as B2bHero } from './B2bHero';
+export { default as B2bAuthority } from './B2bAuthority';
+export { default as B2bProblem } from './B2bProblem';
+export { default as B2bLand } from './B2bLand';
+export { default as B2bHowItWorks } from './B2bHowItWorks';
+export { default as B2bThirtyDays } from './B2bThirtyDays';
+export { default as B2bBeforeAfter } from './B2bBeforeAfter';
+export { default as B2bPricing } from './B2bPricing';
+export { default as B2bBenefits } from './B2bBenefits';
+export { default as B2bTeam } from './B2bTeam';
+export { default as B2bClose } from './B2bClose';
+export { default as B2bFooter } from './B2bFooter';

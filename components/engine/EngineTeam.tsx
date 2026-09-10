@@ -13,7 +13,7 @@ export default function EngineTeam() {
           {team.title}
         </h2>
 
-        <div className="mt-12 sm:mt-14 grid sm:grid-cols-3 gap-4">
+        <div className="mt-12 sm:mt-14 grid sm:grid-cols-2 gap-4 max-w-2xl">
           {team.members.map((m) => (
             <div key={m.name} className="engine-panel p-7 flex flex-col border-white/[0.07]">
               <div className="mb-5">
@@ -22,9 +22,13 @@ export default function EngineTeam() {
                     <Image src={m.image} alt={m.name} fill className="object-cover" sizes="64px" />
                   </div>
                 ) : (
-                  <div className="h-16 w-16 rounded-2xl border border-[rgba(0,217,255,0.25)] bg-[rgba(0,217,255,0.06)] flex items-center justify-center">
-                    <span className="font-mono text-xs text-[var(--e-electric)] tracking-wider">
-                      AE
+                  <div className="h-16 w-16 rounded-2xl border border-white/[0.1] bg-white/[0.04] flex items-center justify-center">
+                    <span className="font-mono text-xs text-white/45 tracking-wider">
+                      {m.name
+                        .split(' ')
+                        .map((p) => p[0])
+                        .join('')
+                        .slice(0, 2)}
                     </span>
                   </div>
                 )}

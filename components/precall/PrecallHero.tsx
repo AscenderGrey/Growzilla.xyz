@@ -20,7 +20,7 @@ const PrecallHero: React.FC = () => {
         </p>
 
         <p className="mt-5 text-xs text-white/40">
-          ~15–18 min · Not a pitch · Diagnosis first
+          ~10 min · Not a pitch · Diagnosis first
         </p>
       </div>
     </section>

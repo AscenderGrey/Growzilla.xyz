@@ -2,7 +2,7 @@ import React from 'react';
 import { ENGINE } from '@/lib/engine/copy';
 
 export default function EngineProof() {
-  const { proof } = ENGINE;
+  const { proof, cases } = ENGINE;
 
   return (
     <section id="proof" className="engine-section scroll-mt-24">
@@ -49,7 +49,23 @@ export default function EngineProof() {
             </ul>
           </div>
         </div>
-        <p className="mt-5 text-xs text-white/28 max-w-xl">{proof.caption}</p>
+
+        <div className="mt-8 grid sm:grid-cols-2 gap-4">
+          {cases.map((c) => (
+            <div
+              key={c.name}
+              className="rounded-xl border border-white/[0.08] bg-white/[0.02] px-5 py-5 sm:px-6"
+            >
+              <p className="text-[15px] font-semibold text-white/90">{c.name}</p>
+              <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-white/30">
+                {c.stage}
+              </p>
+              <p className="mt-3 text-sm text-white/48 leading-relaxed">{c.note}</p>
+            </div>
+          ))}
+        </div>
+
+        <p className="mt-6 text-xs text-white/32 max-w-2xl leading-relaxed">{proof.caption}</p>
       </div>
     </section>
   );

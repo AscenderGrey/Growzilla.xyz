@@ -20,7 +20,7 @@ function parseEligible(raw: string | string[] | undefined): boolean | null {
 
 /**
  * /call — destination after homepage fit check.
- * Video always uses local precall.mp4 (see PrecallVideo forceLocal).
+ * Video always uses local growth.mp4 (see PrecallVideo forceLocal).
  */
 const CallPage: React.FC = () => {
   const router = useRouter();
@@ -73,7 +73,7 @@ const CallPage: React.FC = () => {
         <main>
           <PrecallEligibleBanner eligible={eligible} />
           {showDefaultHero && <PrecallHero />}
-          {/* Always local precall.mp4 on /call */}
+          {/* Always local growth.mp4 on /call */}
           <PrecallVideo forceLocal />
           <PrecallAgenda />
           <PrecallOffer />

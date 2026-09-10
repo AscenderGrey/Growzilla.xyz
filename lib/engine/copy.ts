@@ -9,18 +9,22 @@ export const ENGINE = {
   secondaryHref: '#system',
 
   hero: {
-    eyebrow: 'LinkedIn sales engine · B2B SaaS',
-    sub: 'Book 5–10 qualified meetings with ideal buyers every week — without living in outreach.',
-    trust: ['No long contracts', 'Results in 30 days', 'Risk-free guarantee'],
+    eyebrow: 'Content + setters · B2B startups',
+    sub: 'Book 5–10 qualified meetings every week — LinkedIn content system plus setters we deploy for your business.',
+    trust: ['No long contracts', 'Results in 30 days', 'Min 5 calls · month 1'],
   },
 
   connect: {
     eyebrow: 'How it starts',
-    title: 'Connect LinkedIn once. We run the motion.',
-    body: 'Secure access to your founder profile — and optionally the company page. Content, engagement, and booking run as one system.',
+    title: 'Connect LinkedIn once. We run content and setters.',
+    body: 'Access to your founder profile — and optionally the company page. Content builds trust. Setters open conversations. Meetings land on your calendar.',
     from: 'Your LinkedIn',
-    to: 'Growzilla engine',
-    outcomes: ['Content that builds trust', 'Warm outreach to ICP', 'Calls on your calendar'],
+    to: 'Growzilla',
+    outcomes: [
+      'Content system on founder + company page',
+      'Setters running ICP conversations',
+      'Qualified meetings on your calendar',
+    ],
   },
 
   reality: {
@@ -39,7 +43,7 @@ export const ENGINE = {
       },
       {
         title: 'Tools, no execution',
-        body: 'Sequencers are cheap. Consistent content plus real conversations is rare.',
+        body: 'Sequencers are cheap. Content plus real setters is rare.',
         tone: 'neon' as const,
       },
     ],
@@ -52,13 +56,13 @@ export const ENGINE = {
       '5–10 booked ICP meetings every week as the system compounds',
       'WhatsApp the moment a meeting is set',
       'Content that compounds on founder profile + company page',
-      'Path to 20+ clients without hiring a full sales org early',
+      'Setters you can deploy without building a full sales org',
     ],
   },
 
   system: {
     eyebrow: 'The system',
-    title: 'Four steps. One engine.',
+    title: 'Two engines. One pipeline.',
     steps: [
       {
         n: '01',
@@ -68,20 +72,20 @@ export const ENGINE = {
       },
       {
         n: '02',
-        title: 'Publish',
-        body: 'Founder-led posts that create visibility so outreach lands warm.',
+        title: 'Content system',
+        body: 'Founder-led posts + company page so outreach lands warm — not cold spam.',
         color: 'electric' as const,
       },
       {
         n: '03',
-        title: 'Engage',
-        body: 'Human conversations with decision-makers. No blast spam.',
+        title: 'Setters',
+        body: 'Human conversations with decision-makers. Never sell first. Soft invite only after dialogue.',
         color: 'neon' as const,
       },
       {
         n: '04',
         title: 'Book',
-        body: 'Meetings on your calendar. Instant WhatsApp when they confirm.',
+        body: 'Meetings on your calendar. Instant WhatsApp when they confirm. You close.',
         color: 'neon' as const,
       },
     ],
@@ -91,45 +95,80 @@ export const ENGINE = {
     eyebrow: 'First 30 days',
     title: 'Results compound. Every week makes the next easier.',
     weeks: [
-      { label: 'Week 1', title: 'Assess & setup', body: 'ICP, access, baseline content.', color: 'electric' as const },
-      { label: 'Week 2', title: 'Engine live', body: 'Posts live. First outreach.', color: 'electric' as const },
-      { label: 'Week 3', title: 'Conversations', body: 'Replies stack. Messaging tightens.', color: 'neon' as const },
-      { label: 'Week 4', title: 'Meetings weekly', body: '5+ qualified calls in motion.', color: 'neon' as const },
+      {
+        label: 'Week 1',
+        title: 'Assess & setup',
+        body: 'ICP, access, baseline content, setter brief.',
+        color: 'electric' as const,
+      },
+      {
+        label: 'Week 2',
+        title: 'Engine live',
+        body: 'Posts live. First setter outreach.',
+        color: 'electric' as const,
+      },
+      {
+        label: 'Week 3',
+        title: 'Conversations',
+        body: 'Replies stack. Messaging tightens.',
+        color: 'neon' as const,
+      },
+      {
+        label: 'Week 4',
+        title: 'Meetings weekly',
+        body: '5+ qualified calls in motion.',
+        color: 'neon' as const,
+      },
     ],
   },
 
   proof: {
-    eyebrow: 'Profile maturity',
+    eyebrow: 'How trust compounds',
     title: 'Presence gets meetings. Silence gets ignored.',
-    caption: 'Illustrative of how trust compounds — results vary by ICP and consistency.',
+    caption:
+      'Qualified = ICP decision-maker who books a discovery call. Target: 5–10 / week as the system compounds. Guarantee: min 5 booked calls in month 1 or we keep working — end deposit only after results.',
     before: {
-      metric: '~10%',
-      label: 'Connection acceptance',
+      metric: 'Cold',
+      label: 'Typical founder LinkedIn',
       points: ['Quiet profile', 'No consistent posts', 'Cold outreach ignored'],
     },
     after: {
-      metric: '90%+',
-      label: 'Connection acceptance',
-      points: ['Strong personal brand', 'High-signal posts', 'Warm conversations daily'],
+      metric: 'Warm',
+      label: 'Content + setters live',
+      points: ['High-signal founder posts', 'Setters open real dialogue', 'Meetings land weekly'],
     },
   },
 
+  cases: [
+    {
+      name: 'Agentflow',
+      stage: 'B2B · under management',
+      note: 'LinkedIn motion running — content + outbound as one system.',
+    },
+    {
+      name: 'Longsword Digital',
+      stage: 'B2B · under management',
+      note: 'Operator-led delivery for pipeline, not vanity metrics.',
+    },
+  ],
+
   pricing: {
     eyebrow: 'Investment',
-    title: 'One engine. Clear price. Real guarantee.',
-    product: 'LinkedIn sales engine · done for you',
+    title: 'Productized slot. Clear price. Real guarantee.',
+    product: 'Content system + setters · done for you',
     price: 500,
     period: '/ month',
     included: [
-      'Full content system + outreach',
+      'Full content system (founder + company page)',
+      'Setters deployed for your ICP',
       '5–10 qualified meetings / week target',
-      'WhatsApp real-time notifications',
-      'Founder + company LinkedIn managed',
+      'WhatsApp the moment a meeting books',
     ],
-    footnote: '$500 to start · $500 end deposit after first results · until 20 clients',
+    footnote:
+      '$500 start · $500 end deposit after first results · until 20 clients. Productized agent unit — not a junior freelance retainer.',
     guaranteeTitle: 'Minimum 5 booked client calls in month 1.',
     guaranteeBody:
-      'If we miss, we keep working until you hit it. End deposit only after results.',
+      'Qualified = ICP buyer who books discovery. If we miss 5 in month 1, we keep working until you hit it. End deposit only after results. Weekly target of 5–10 compounds after the system is live.',
   },
 
   freedom: {
@@ -138,7 +177,7 @@ export const ENGINE = {
     items: [
       { title: 'Close buyers', body: 'Show up to people who already raised their hand.' },
       { title: 'Hire right', body: 'Don’t use founder hours as a permanent SDR.' },
-      { title: 'Ship product', body: 'Leave LinkedIn ops to the engine.' },
+      { title: 'Ship product', body: 'Leave content + setter ops to us.' },
       { title: 'Be seen', body: 'Investors and dream customers find you first.' },
     ],
   },
@@ -155,13 +194,6 @@ export const ENGINE = {
         linkedin: 'https://linkedin.com/in/albert-elmgart' as string | null,
       },
       {
-        name: 'Account Executive',
-        role: 'Client fit & pipeline',
-        quote: 'Exact program fit for your stage — then keep the calendar full.',
-        image: null as string | null,
-        linkedin: null as string | null,
-      },
-      {
         name: 'Jayleen Ko',
         role: 'CMO · AI',
         quote: 'Strategy, testing, and scale. Always on behind every account.',
@@ -176,12 +208,13 @@ export const ENGINE = {
   close: {
     eyebrow: 'Next step',
     title: 'Not another agency.',
-    sub: 'Your LinkedIn — as a predictable revenue machine.',
+    sub: 'Content + setters. Calendar full of buyers.',
     note: 'Takes 15 minutes. Honest yes or no.',
   },
 
   footer: {
-    tagline: 'Built for B2B SaaS founders who want predictable pipeline without the chaos.',
+    tagline:
+      'Built for B2B founders who want 5–10 qualified meetings a week without living in outreach.',
     links: [
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/albert-elmgart/' },
       { label: 'X', href: 'https://x.com/ascendergrey' },

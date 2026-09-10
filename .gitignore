@@ -41,3 +41,11 @@ Thumbs.db
 .worktrees/
 
 .env*
+
+# OpenNext / Cloudflare
+.open-next/
+.dev.vars
+.wrangler/
+
+# Video masters
+/_video-masters/

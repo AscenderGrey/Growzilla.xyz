@@ -20,9 +20,10 @@ export default function EngineAuthority() {
       <div className="engine-wrap py-12 sm:py-14">
         <div className="flex flex-col xl:flex-row xl:items-end gap-10 xl:gap-16">
           <div className="xl:max-w-sm shrink-0">
-            <p className="engine-eyebrow engine-eyebrow-mute mb-3">Built for funded founders</p>
+            <p className="engine-eyebrow engine-eyebrow-mute mb-3">Built for B2B startups</p>
             <p className="text-[15px] sm:text-base text-white/50 leading-relaxed">
-              Operator-led delivery for B2B SaaS teams that need pipeline — not another tool stack.
+              Content system + setters for founders who need 5–10 meetings a week — not another tool
+              stack.
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
               <span className="text-[10px] uppercase tracking-[0.16em] text-white/25">

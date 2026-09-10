@@ -2,14 +2,14 @@ import React from 'react';
 
 const ENGINES = [
   {
-    label: '01 · Content foundation',
-    title: 'Profile + posts that raise acceptance 10% → 90%+',
-    body: 'Founder profile (5 pieces/week) + company page (2–3/week), fully automated. Personal brand = momentum. Company page = credibility.',
+    label: '01 · Content system',
+    title: 'Profile + posts that open doors',
+    body: 'Founder profile (5 pieces/week) + company page (2–3/week), fully managed. Personal brand = momentum. Company page = credibility. Content is the warm-up for every conversation.',
   },
   {
-    label: '02 · Outreach engine',
-    title: 'Real conversations. Never sell first.',
-    body: 'ICP list → connect → unique insight + open question → dialogue → soft invite. Same setter logic as a live call — adapted for LinkedIn DMs. Your profile already sells. You show up to meetings.',
+    label: '02 · Setters',
+    title: 'Deployed outreach. Real conversations. Never sell first.',
+    body: 'ICP list → connect → unique insight + open question → dialogue → soft invite. Setters run the motion on LinkedIn so you don’t. Your profile already sells. You show up to meetings.',
   },
 ];
 

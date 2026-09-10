@@ -53,7 +53,7 @@ const PrecallPage: React.FC = () => {
 
         <main>
           <PrecallHero />
-          {/* Prefer local recording; same asset as /call */}
+          {/* Local growth.mp4 — same asset as /call */}
           <PrecallVideo forceLocal />
           <PrecallAgenda />
           <PrecallOffer />

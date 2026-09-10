@@ -1,7 +1,11 @@
 import React from 'react';
 import { ENGINE } from '@/lib/engine/copy';
 
-export default function EnginePricing() {
+type Props = {
+  onBookClick?: () => void;
+};
+
+export default function EnginePricing({ onBookClick }: Props) {
   const { pricing } = ENGINE;
 
   return (
@@ -49,14 +53,24 @@ export default function EnginePricing() {
               <p className="text-sm text-white/50 leading-relaxed">{pricing.guaranteeBody}</p>
             </div>
 
-            <a
-              href={ENGINE.ctaHref}
-              className="engine-btn engine-btn-neon engine-btn-lg w-full mt-8"
-            >
-              {ENGINE.cta}
-            </a>
+            {onBookClick ? (
+              <button
+                type="button"
+                onClick={onBookClick}
+                className="engine-btn engine-btn-neon engine-btn-lg w-full mt-8"
+              >
+                {ENGINE.cta}
+              </button>
+            ) : (
+              <a
+                href={ENGINE.ctaHref}
+                className="engine-btn engine-btn-neon engine-btn-lg w-full mt-8"
+              >
+                {ENGINE.cta}
+              </a>
+            )}
             <p className="mt-4 text-center text-[12px] text-white/30">
-              15-minute fit call · honest yes or no
+              Fit call · honest yes or no · content + setters
             </p>
           </div>
         </div>

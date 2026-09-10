@@ -99,7 +99,7 @@ export default function EngineConnectStage({ growzillaLogo }: Props) {
           <div className="mt-5 grid grid-cols-3 gap-2">
             {[
               { label: 'Content', color: 'var(--e-electric)' },
-              { label: 'Outreach', color: 'var(--e-mint)' },
+              { label: 'Setters', color: 'var(--e-mint)' },
               { label: 'Booked calls', color: 'var(--e-neon)' },
             ].map((s) => (
               <div

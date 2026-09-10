@@ -1,12 +1,13 @@
 import React from 'react';
 
+/** Topics covered in the ~10 min growth video (not hard timestamps). */
 const CHAPTERS = [
-  { n: '01', title: 'The promise: 5–10 qualified meetings / week', time: '2 min' },
-  { n: '02', title: 'Why founders stall on LinkedIn', time: '3 min' },
-  { n: '03', title: 'Step 1 — Content foundation (10% → 90%+)', time: '4 min' },
-  { n: '04', title: 'Step 2 — Outreach engine (never sell first)', time: '4 min' },
-  { n: '05', title: 'The compounding loop + daily life', time: '3 min' },
-  { n: '06', title: 'Objections, fit call, next step', time: '2 min' },
+  { n: '01', title: 'The promise: 5–10 qualified meetings / week' },
+  { n: '02', title: 'Why founders stall on LinkedIn' },
+  { n: '03', title: 'Content system — profile + posts that open doors' },
+  { n: '04', title: 'Setters + outreach — conversations, never sell first' },
+  { n: '05', title: 'The compounding loop + how delivery works' },
+  { n: '06', title: 'Fit, objections, and what happens next' },
 ];
 
 const PrecallAgenda: React.FC = () => {
@@ -26,15 +27,9 @@ const PrecallAgenda: React.FC = () => {
 
         <ol className="divide-y divide-white/[0.06] border-y border-white/[0.06]">
           {CHAPTERS.map((c) => (
-            <li
-              key={c.n}
-              className="flex items-baseline justify-between gap-4 py-3.5"
-            >
-              <div className="flex items-baseline gap-3 min-w-0">
-                <span className="font-mono text-xs text-zilla-neon/70 shrink-0">{c.n}</span>
-                <span className="text-sm sm:text-base text-white/85">{c.title}</span>
-              </div>
-              <span className="text-xs text-white/35 shrink-0 tabular-nums">{c.time}</span>
+            <li key={c.n} className="flex items-baseline gap-3 py-3.5 min-w-0">
+              <span className="font-mono text-xs text-zilla-neon/70 shrink-0">{c.n}</span>
+              <span className="text-sm sm:text-base text-white/85">{c.title}</span>
             </li>
           ))}
         </ol>

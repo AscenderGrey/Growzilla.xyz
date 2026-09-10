@@ -1,0 +1,197 @@
+/* Growzilla B2B premium landing — page-scoped, private-bank calm */
+
+.b2b-page {
+  --b2b-mint: #00f5a0;
+  --b2b-mint-dim: rgba(0, 245, 160, 0.12);
+  --b2b-mint-glow: rgba(0, 245, 160, 0.14);
+  --b2b-card: #111113;
+  --b2b-card-elevated: #151518;
+  --b2b-border: rgba(255, 255, 255, 0.07);
+  --b2b-border-mint: rgba(0, 245, 160, 0.18);
+  background: #0a0a0a;
+  color: rgba(255, 255, 255, 0.92);
+  selection-background-color: rgba(0, 245, 160, 0.28);
+}
+
+.b2b-page ::selection {
+  background: rgba(0, 245, 160, 0.28);
+  color: #0a0a0a;
+}
+
+.b2b-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+}
+
+.b2b-content {
+  position: relative;
+  z-index: 2;
+}
+
+.b2b-mint {
+  color: var(--b2b-mint);
+}
+
+.b2b-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 22px;
+  border-radius: 8px;
+  background: var(--b2b-mint);
+  color: #0a0a0a;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out, filter 150ms ease-out;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.12) inset, 0 8px 24px rgba(0, 245, 160, 0.1);
+}
+
+.b2b-btn-primary:hover {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.16) inset, 0 12px 32px rgba(0, 245, 160, 0.16);
+}
+
+.b2b-btn-primary-lg {
+  height: 56px;
+  padding: 0 28px;
+  font-size: 15px;
+}
+
+.b2b-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+  font-weight: 500;
+  transition: border-color 150ms ease-out, color 150ms ease-out, background 150ms ease-out;
+}
+
+.b2b-btn-ghost:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.b2b-card {
+  background: var(--b2b-card);
+  border: 1px solid var(--b2b-border);
+  border-radius: 12px;
+  transition: border-color 200ms ease-out, box-shadow 200ms ease-out;
+}
+
+.b2b-card:hover {
+  border-color: rgba(0, 245, 160, 0.22);
+  box-shadow: 0 0 0 1px rgba(0, 245, 160, 0.04), 0 16px 48px rgba(0, 0, 0, 0.35);
+}
+
+.b2b-card-static:hover {
+  border-color: var(--b2b-border);
+  box-shadow: none;
+}
+
+.b2b-card-glow {
+  border-color: var(--b2b-border-mint);
+  box-shadow:
+    0 0 0 1px rgba(0, 245, 160, 0.08),
+    0 0 48px rgba(0, 245, 160, 0.07),
+    0 24px 64px rgba(0, 0, 0, 0.45);
+}
+
+.b2b-card-glow:hover {
+  border-color: rgba(0, 245, 160, 0.32);
+  box-shadow:
+    0 0 0 1px rgba(0, 245, 160, 0.12),
+    0 0 56px rgba(0, 245, 160, 0.1),
+    0 28px 72px rgba(0, 0, 0, 0.5);
+}
+
+.b2b-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: rgba(0, 245, 160, 0.1);
+  color: var(--b2b-mint);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.b2b-eyebrow {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(0, 245, 160, 0.78);
+}
+
+.b2b-section {
+  padding: 6rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+@media (min-width: 640px) {
+  .b2b-section {
+    padding: 7.5rem 0;
+  }
+}
+
+.b2b-wrap {
+  width: 100%;
+  max-width: 68rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .b2b-wrap {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+.b2b-h2 {
+  font-family: 'Clash Display', 'Satoshi', system-ui, sans-serif;
+  font-weight: 600;
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: rgba(255, 255, 255, 0.95);
+  max-width: 40rem;
+}
+
+.b2b-body {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.52);
+  max-width: 36rem;
+}
+
+.b2b-hero-wash {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% -10%, rgba(0, 245, 160, 0.07), transparent 60%),
+    radial-gradient(ellipse 40% 30% at 80% 20%, rgba(0, 245, 160, 0.03), transparent 50%);
+}

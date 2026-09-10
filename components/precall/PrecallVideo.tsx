@@ -1,7 +1,8 @@
 import React, { useMemo } from 'react';
 
-/** Local precall recording. Env override optional for Loom/YouTube later. */
-const LOCAL_PRECALL_VIDEO = '/precall/precall.mp4';
+/** Web-optimized growth / precall recording (compressed from GrowzillaGrowtVideo master). */
+const LOCAL_PRECALL_VIDEO = '/precall/growth.mp4';
+const LOCAL_PRECALL_POSTER = '/precall/growth-poster.jpg';
 
 function resolveVideoUrl(forceLocal?: boolean): string {
   if (forceLocal) return LOCAL_PRECALL_VIDEO;
@@ -39,7 +40,7 @@ function toEmbedUrl(url: string): { type: 'iframe' | 'video' | 'none'; src: stri
 }
 
 type PrecallVideoProps = {
-  /** Always use /precall/precall.mp4 (ignore env override). */
+  /** Always use local growth.mp4 (ignore env override). */
   forceLocal?: boolean;
 };
 
@@ -68,6 +69,11 @@ const PrecallVideo: React.FC<PrecallVideoProps> = ({ forceLocal = false }) => {
                 controls
                 playsInline
                 preload="metadata"
+                poster={
+                  embed.src === LOCAL_PRECALL_VIDEO || embed.src.endsWith('/growth.mp4')
+                    ? LOCAL_PRECALL_POSTER
+                    : undefined
+                }
               >
                 <source src={embed.src} type="video/mp4" />
                 Your browser does not support the video tag.
